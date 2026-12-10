@@ -1,0 +1,1 @@
+window.ELENCO_SLIDE = [];

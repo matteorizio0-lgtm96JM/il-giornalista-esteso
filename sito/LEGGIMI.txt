@@ -1,0 +1,19 @@
+IL GIORNALISTA ESTESO - sito dell'evento
+
+APRIRE IL SITO
+Doppio clic su index.html.
+
+AGGIUNGERE SLIDE
+1. Copia i file (meglio PDF) nella cartella "slide". Il nome del file diventa il titolo.
+2. Doppio clic su "aggiorna-slide.cmd".
+3. Ricarica il sito online (ripubblica la cartella).
+
+FONT DELLA LOCANDINA (LT Saeada)
+Metti nella cartella "font" i file:
+LTSaeada-Light.otf, LTSaeada-Medium.otf, LTSaeada-SemiBold.otf
+Finché mancano, il sito usa un font simile (Outfit).
+
+MODIFICARE LE SLIDE DEL CORSO
+I testi sono in slide-contenuti.js. Poi va rigenerato il PDF
+slide/il-giornalista-esteso.pdf stampando stampa.html con Edge o Chrome
+(Salva come PDF, margini nessuno, grafica di sfondo attiva).
