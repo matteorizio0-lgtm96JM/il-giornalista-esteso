@@ -41,6 +41,7 @@ window.SLIDE = (function () {
       "Strumento sviluppato da Carraro LAB"),
 
     punti(B1, "Esercitazione: DecisiOnAI", [
+      "Apri <strong>decisionai.metareality.it</strong> dal telefono",
       "Scegli un’attività del tuo lavoro in cui usi o vorresti usare l’AI",
       "Descrivi in DecisiOnAI l’applicazione e il caso d’uso",
       "Avvia l’analisi e leggi rischi, mitigazioni e vantaggi",
