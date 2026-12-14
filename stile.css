@@ -251,3 +251,9 @@ body.sito::before{content:"";position:fixed;inset:0;z-index:-1;background:url("i
 .cl-pannello .cl-scarica{margin-top:34px;padding-top:26px;border-top:1px solid var(--linea)}
 .cl-scarica .tasto{margin:0}
 @media (max-width:600px){.cl-scarica .tasto{display:block;text-align:center}}
+
+/* Carraro Lab: foto piccola, a fine testo */
+.cl-pannello .cl-figura{margin-top:34px;max-width:440px}
+
+/* Frase finale: distinta dall'elenco degli strumenti */
+.cl-pannello .riquadro p.cl-chiusura{margin-top:44px;padding-left:clamp(16px,2vw,28px);border-left:4px solid var(--ciano);font-size:clamp(20px,2.1vw,31px);font-weight:500;line-height:1.4;max-width:34em}
