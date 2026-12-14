@@ -102,28 +102,23 @@ footer{margin-top:30px}
 .alt{font-size:16px;color:var(--ciano);margin-top:10px}
 
 /* slide 1280x720 */
-.slide{width:1280px;height:720px;padding:56px 72px;overflow:hidden;font-size:27px;line-height:1.42;color:#fff;
-  display:flex;flex-direction:column;text-align:left;
-  background:var(--rete) center/cover,linear-gradient(160deg,#0e508d,#0a3a66 55%,#0a2c4a)}
-.slide .occhiello{font:600 21px var(--data);color:var(--ciano);text-transform:uppercase;letter-spacing:.06em}
-.slide h2{font-size:50px;padding-bottom:16px;margin:6px 0 26px;border-bottom:3px solid #fff}
-.slide ul{list-style:none}
-.slide li{position:relative;padding-left:34px;margin-bottom:14px}
-.slide li::before{content:"»";position:absolute;left:0;color:var(--ciano);font-weight:700}
-.slide .colonne{display:grid;grid-template-columns:1fr 1fr;gap:36px}
-.slide .box{background:var(--riquadro);padding:22px 28px}
-.slide .box h3{font-size:28px;color:var(--ciano);margin-bottom:12px}
-.slide .box li{font-size:24px}
-.slide .nota{margin-top:auto;background:var(--tasto);padding:14px 24px;font-weight:600}
-.slide.grande{justify-content:center;align-items:center;text-align:center;
-  background:var(--rete) center/cover,linear-gradient(180deg,#0e508d,#05a3da 75%,#0b6fb0)}
-.slide.grande h2{border:0;font-size:72px;margin:14px 0;padding:0;max-width:1080px;line-height:1.12}
-.slide.grande p{max-width:960px;font-size:30px}
-.slide.grande img{height:78px;margin-bottom:34px}
-.slide.grande .box{margin-top:30px;font:700 28px var(--data)}
-.slide table{width:100%;border-collapse:collapse;font-size:27px}
-.slide td{padding:13px 0;border-bottom:1px solid var(--linea)}
-.slide td:first-child{width:250px;font-weight:700;color:var(--ciano)}
+.slide{width:1280px;height:720px;overflow:hidden;background:#fff;color:#0a2c4a;font:300 28px/1.42 "Outfit","Segoe UI",sans-serif;text-align:left;display:flex;flex-direction:column}
+.slide header{height:120px;flex:none;display:flex;align-items:center;padding:0 72px;color:#fff;background:#0b3f6f}
+.slide header h2{font-size:38px;line-height:1.15;font-weight:600;margin:0;padding:0;border:0;color:#fff}
+.slide .corpo{padding:30px 72px 16px}
+.slide.fitta{font-size:25px}
+.slide .corpo p{margin:0 0 16px}
+.slide .corpo h3{font-size:1.04em;font-weight:600;color:#0e508d;margin:6px 0 10px}
+.slide .corpo ul{list-style:disc;padding-left:28px;margin:0 0 16px}
+.slide .corpo li{margin-bottom:8px}
+.slide .corpo li::marker{color:#127ab0}
+.slide .corpo a{color:#0f6da0}
+.slide .corpo strong{font-weight:600}
+.slide .due{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.slide.copertina{justify-content:center;padding:0 96px;color:#fff;background:#06243e url("img/sfondo-scuro.jpg") center/cover}
+.slide.copertina img{height:74px;align-self:flex-start;margin-bottom:44px}
+.slide.copertina h2{font-size:64px;line-height:1.15;font-weight:700;margin:0 0 22px;padding:0;border:0;color:#fff}
+.slide.copertina p{font-size:30px;margin:0 0 18px}
 
 @media (max-width:900px){
   #apri-menu{display:block}
