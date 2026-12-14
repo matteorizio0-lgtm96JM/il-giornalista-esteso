@@ -262,3 +262,6 @@ body.sito::before{content:"";position:fixed;inset:0;z-index:-1;background:url("i
 .cl-pannello .cl-figura{max-width:none;margin-top:30px}
 .cl-pannello .cl-figura img{aspect-ratio:21/9;object-fit:cover;object-position:center 35%}
 @media (max-width:600px){.cl-pannello .cl-figura img{aspect-ratio:16/9}}
+
+/* Frase finale senza barra laterale */
+.cl-pannello .riquadro p.cl-chiusura{border-left:0;padding-left:0;margin-top:40px;font-weight:600}
