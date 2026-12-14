@@ -265,3 +265,8 @@ body.sito::before{content:"";position:fixed;inset:0;z-index:-1;background:url("i
 
 /* Frase finale senza barra laterale */
 .cl-pannello .riquadro p.cl-chiusura{border-left:0;padding-left:0;margin-top:40px;font-weight:600}
+
+/* Strumenti ad elenco puntato, frase finale più piccola */
+.cl-pannello .elenco-strumenti p{position:relative;padding:0 0 0 26px;margin:0 0 20px;border:0}
+.cl-pannello .elenco-strumenti p::before{content:"";position:absolute;left:3px;top:.7em;width:8px;height:8px;border-radius:50%;background:var(--ciano)}
+.cl-pannello .riquadro p.cl-chiusura{font-size:clamp(16px,1.4vw,20px);font-weight:500;margin-top:34px;max-width:60em}
