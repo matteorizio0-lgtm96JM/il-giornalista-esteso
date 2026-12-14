@@ -257,3 +257,8 @@ body.sito::before{content:"";position:fixed;inset:0;z-index:-1;background:url("i
 
 /* Frase finale: distinta dall'elenco degli strumenti */
 .cl-pannello .riquadro p.cl-chiusura{margin-top:44px;padding-left:clamp(16px,2vw,28px);border-left:4px solid var(--ciano);font-size:clamp(20px,2.1vw,31px);font-weight:500;line-height:1.4;max-width:34em}
+
+/* Foto a tutta larghezza, orizzontale, dopo l'introduzione */
+.cl-pannello .cl-figura{max-width:none;margin-top:30px}
+.cl-pannello .cl-figura img{aspect-ratio:21/9;object-fit:cover;object-position:center 35%}
+@media (max-width:600px){.cl-pannello .cl-figura img{aspect-ratio:16/9}}
