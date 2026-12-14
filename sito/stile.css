@@ -190,3 +190,14 @@ body.sito::before{content:"";position:fixed;inset:0;z-index:-1;background:url("i
   .loghi img:nth-child(2){flex:0 0 37.7%}
   .loghi img:nth-child(3){flex:0 0 62.3%}
 }
+
+/* Sezione Carraro Lab */
+.carraro{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(20px,3vw,48px);align-items:center;margin-top:24px}
+.carraro p{font-size:clamp(17px,1.6vw,24px);margin-bottom:16px}
+.carraro img{width:100%;height:auto;display:block;border:1px solid var(--linea)}
+.strumenti-carraro{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:28px}
+.strumenti-carraro a{display:block;color:#fff;text-decoration:none;background:rgba(18,122,176,.28);border:1px solid var(--linea);padding:20px 22px}
+.strumenti-carraro a:hover{background:rgba(18,122,176,.55)}
+.strumenti-carraro h3{font-size:1.2em;margin-bottom:8px;color:var(--ciano)}
+.strumenti-carraro p{font-size:.92em;line-height:1.45}
+@media (max-width:900px){.carraro{grid-template-columns:1fr}}
