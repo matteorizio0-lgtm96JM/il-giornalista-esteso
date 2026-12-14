@@ -201,3 +201,17 @@ body.sito::before{content:"";position:fixed;inset:0;z-index:-1;background:url("i
 .strumenti-carraro h3{font-size:1.2em;margin-bottom:8px;color:var(--ciano)}
 .strumenti-carraro p{font-size:.92em;line-height:1.45}
 @media (max-width:900px){.carraro{grid-template-columns:1fr}}
+
+/* Carraro Lab: fascia a tutta larghezza, senza riquadri; elenco con linee sottili come il programma */
+.fascia-carraro{background:rgba(0,26,46,.55);padding:clamp(40px,5vw,80px) 0;margin:30px 0 0}
+.fascia-carraro h2{font-size:clamp(30px,3.4vw,52px);padding-bottom:12px;border-bottom:2px solid #fff;margin-bottom:8px}
+.fascia-carraro .carraro{margin-top:28px;align-items:start}
+.fascia-carraro .carraro .apertura{font-size:clamp(20px,2.2vw,32px);font-weight:500;line-height:1.35}
+.fascia-carraro .carraro img{border:0}
+.elenco-strumenti{margin-top:clamp(28px,4vw,56px)}
+.elenco-strumenti a{display:grid;grid-template-columns:minmax(200px,26%) 1fr;gap:10px 40px;padding:22px 0;border-top:1px solid var(--linea);color:#fff;text-decoration:none}
+.elenco-strumenti a:last-child{border-bottom:1px solid var(--linea)}
+.elenco-strumenti h3{font-size:clamp(20px,1.9vw,28px);color:#fff}
+.elenco-strumenti p{font-size:clamp(16px,1.35vw,20px);line-height:1.5}
+.elenco-strumenti a:hover h3{color:var(--ciano);text-decoration:underline;text-underline-offset:6px}
+@media (max-width:900px){.elenco-strumenti a{grid-template-columns:1fr}}
