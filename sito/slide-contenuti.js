@@ -26,7 +26,9 @@ window.SLIDE = (function () {
 <tr><td>17:45 – 18:00</td><td>Debrief e conclusioni</td></tr></table></div>`,
 
 
-    grande("", "Dove passa il confine tra usare lo strumento e delegare il giudizio?", "Cosa sta già cambiando nelle redazioni, al di là dell’hype? Quali errori si ripetono più spesso?"),
+    grande("La domanda del pomeriggio", "Dove passa il confine tra usare uno strumento e delegargli il giudizio?", "", `<div class="box">Introduzione · Francesca Pierri con Alessio Jacona</div>`),
+
+    `<div class="slide"><div class="occhiello">Pausa · Si riparte alle 14:45</div><h2>Prepariamoci al laboratorio</h2><div class="colonne qr"><div class="box"><h3>Collegati al wi-fi</h3><ul><li>Rete: <strong>[nome rete]</strong></li><li>Password: <strong>[password]</strong></li></ul><h3>Apri la pagina degli strumenti</h3><ul><li>Inquadra il QR code</li><li>Tutti gli strumenti e i video di oggi, in ordine</li></ul></div><div class="box qrbox"><img class="qr" src="img/qr-sito.svg" alt="QR code del sito"><p>il-giornalista-esteso.metareality.it</p></div></div></div>`,
 
     grande("Blocco 1", "Strumenti e regole", "", `<div class="box">Con Gualtiero e Roberto Carraro</div>`),
 
@@ -78,6 +80,16 @@ window.SLIDE = (function () {
       "Il caso West Nile", ["Una cronista ricostruisce in poche ore un tema mai seguito", "Aprendo i bollettini scopre un dato riferito all’anno sbagliato", "Lo corregge e intervista un epidemiologo"],
       "Verifica sempre sulla fonte originale: dato, anno, provenienza."),
 
+    punti(B2, "La checklist minima di verifica", [
+      "Da dove viene il contenuto, e chi l’ha diffuso per primo?",
+      "Il rilevatore dà un indizio, non un verdetto: incrocialo con fonte e contesto",
+      "Ogni fonte citata dall’AI esiste davvero? Aprila e leggila",
+      "Dati, date e nomi corrispondono alla fonte originale?",
+      "La notizia è già stata verificata da altri?",
+      "Hai sentito direttamente le persone coinvolte?",
+      "Se hai usato l’AI, sai dichiararlo e risponderne?"
+    ], "Quello che firmi lo firmi tu."),
+
     grande("Blocco 3", "Media e futuro dell’informazione", "", `<div class="box">Introduce Giovanni De Negri · Con Gualtiero e Roberto Carraro</div>`),
 
     due(B3, "Council: il dibattito a più voci",
@@ -113,6 +125,8 @@ window.SLIDE = (function () {
       "Google Pinpoint", ["Rende ricercabili PDF, scansioni, email, audio", "Estrae persone, organizzazioni, luoghi", "Gratuito, su richiesta di accesso; supporta l’italiano"],
       "Attenzione", ["Una ricorrenza va verificata", "Leggere i documenti su cui si firma", "Proteggi la fonte: valuta cosa caricare online"]),
 
-    grande("", "Debrief e conclusioni", "", `<div class="box">Con tutti i relatori · modera Francesca Pierri</div>`)
+    grande("", "Debrief e conclusioni", "", `<div class="box">Con tutti i relatori · modera Francesca Pierri</div>`),
+
+    `<div class="slide grande"><img src="img/logo-carrarolab.png" alt="CarraroLAB innovation design"><h2>Grazie!</h2><div class="grazie"><img class="qr" src="img/qr-sito.svg" alt="QR code del sito"><div><p><strong>Strumenti, video e materiali</strong><br>restano disponibili nella pagina del QR code</p><div class="box">Prima di uscire, firmate al desk all’ingresso con l’orario</div></div></div></div>`
   ];
 })();

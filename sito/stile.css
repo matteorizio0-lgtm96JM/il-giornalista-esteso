@@ -274,3 +274,13 @@ body.sito::before{content:"";position:fixed;inset:0;z-index:-1;background:url("i
 .slide .colonne.tre{grid-template-columns:repeat(3,1fr);gap:28px}
 .slide .colonne.tre .box{padding:26px 26px 30px}
 .slide .colonne.tre .box p{font-size:25px;line-height:1.4}
+
+/* slide con QR code */
+.slide .colonne.qr{grid-template-columns:1.25fr 1fr}
+.slide .qrbox{display:flex;flex-direction:column;align-items:center;gap:14px;padding:22px}
+.slide img.qr{background:#fff;padding:20px;width:300px;height:300px;display:block}
+.slide .qrbox p{font-size:21px;text-align:center;margin:0}
+.slide.grande img.qr{height:276px;width:276px;margin:0;padding:18px}
+.slide .grazie{display:flex;gap:50px;align-items:center;text-align:left;margin-top:26px}
+.slide .grazie p{font-size:30px;margin:0 0 18px;max-width:none}
+.slide .grazie .box{margin:0;font-size:27px}
