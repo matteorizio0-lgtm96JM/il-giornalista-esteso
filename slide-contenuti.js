@@ -1,9 +1,9 @@
 // Testi delle slide. Dopo una modifica, rigenerare il PDF (vedi LEGGIMI.txt).
 window.SLIDE = (function () {
   const lista = a => `<ul>${a.map(x => `<li>${x}</li>`).join("")}</ul>`;
-  const testa = (occhiello, titolo) => `${/^Blocco/.test(occhiello) ? "" : `<div class="occhiello">${occhiello}</div>`}<h2>${titolo}</h2>`;
+  const testa = (occhiello, titolo) => `${/^Blocco/.test(occhiello) || !occhiello ? "" : `<div class="occhiello">${occhiello}</div>`}<h2>${titolo}</h2>`;
   const grande = (occhiello, titolo, testo, extra = "") =>
-    `<div class="slide grande">${/^Blocco/.test(occhiello) ? "" : `<div class="occhiello">${occhiello}</div>`}<h2>${titolo}</h2>${testo ? `<p>${testo}</p>` : ""}${extra}</div>`;
+    `<div class="slide grande">${/^Blocco/.test(occhiello) || !occhiello ? "" : `<div class="occhiello">${occhiello}</div>`}<h2>${titolo}</h2>${testo ? `<p>${testo}</p>` : ""}${extra}</div>`;
   const punti = (occhiello, titolo, a, nota) =>
     `<div class="slide">${testa(occhiello, titolo)}${lista(a)}${nota ? `<div class="nota">${nota}</div>` : ""}</div>`;
   const due = (occhiello, titolo, t1, a1, t2, a2, nota) =>
@@ -12,12 +12,12 @@ window.SLIDE = (function () {
   const B1 = "Blocco 1 · Strumenti e regole";
   const B2 = "Blocco 2 · Verifica, fonti e responsabilità";
   const B3 = "Blocco 3 · Media e futuro dell’informazione";
-  const CA = "La cassetta degli attrezzi AI del giornalista";
+  const CA = "";
 
   return [
     `<div class="slide grande"><img src="img/logo-carrarolab.png" alt="CarraroLAB innovation design"><h2>IL GIORNALISTA ESTESO</h2><p><strong>Usare l’intelligenza artificiale senza perdere il controllo della notizia</strong></p><div class="box">Mercoledì 16 dicembre 2026, 14:00 – 18:00<br>Esperienza Europa – David Sassoli · Piazza Venezia 6, Roma</div></div>`,
 
-    `<div class="slide">${testa("Il pomeriggio", "Programma")}<table>
+    `<div class="slide">${testa("", "Programma")}<table>
 <tr><td>14:00 – 14:30</td><td>Introduzione: l’AI nel lavoro giornalistico</td></tr>
 <tr><td>14:30 – 14:45</td><td>Pausa</td></tr>
 <tr><td>14:45 – 15:45</td><td>Strumenti e regole</td></tr>
@@ -28,11 +28,11 @@ window.SLIDE = (function () {
 
     grande("Blocco 1", "Strumenti e regole", "", `<div class="box">Con Gualtiero e Roberto Carraro</div>`),
 
-    punti(B1, "La domanda della professione", [
+    punti(B1, "AI literacy, responsabilità e trasparenza", [
       "<strong>AI literacy</strong>: l’AI Act chiede formazione e uso consapevole, agli editori e al singolo giornalista",
-      "<strong>Responsabilità</strong>: quello che firmi lo firmi tu",
+      "<strong>Responsabilità</strong>: il giornalista risponde di ciò che pubblica",
       "<strong>Trasparenza</strong>: quando e quanto dichiarare l’uso dell’AI"
-    ], "Usiamo l’AI anche quando non ce ne accorgiamo, per esempio nelle risposte in cima ai motori di ricerca."),
+    ], "In discussione: ci sono applicazioni di IA che i giornalisti usano senza rendersene conto, ad esempio i motori di ricerca?"),
 
     due(B1, "DecisiOnAI: decidere prima di adottare",
       "A cosa serve", ["Analizza le applicazioni di AI usate nel lavoro", "Identifica i rischi e le mitigazioni secondo AI Act e leggi italiane", "Aiuta a decidere non solo se adottare uno strumento, ma anche come"],
@@ -52,7 +52,7 @@ window.SLIDE = (function () {
       "Esercitazione", ["Visita AI City dallo smartphone", "Prova il chatbot di navigazione", "Immagina un evento di divulgazione, online o in presenza"],
       "In discussione: qual è il ruolo del giornalista nella sfida dell’AI literacy?"),
 
-    grande("Blocco 2", "Verifica, fonti e responsabilità", "", `<div class="box">Il caso New York Times contro OpenAI: di chi sono le notizie che l’AI ci restituisce?</div>`),
+    grande("Blocco 2", "Verifica, fonti e responsabilità", "", `<div class="box">Il caso New York Times contro OpenAI</div>`),
 
     due(B2, "Verifica di immagini e video",
       "Due approcci", ["<strong>Filigrane digitali</strong>: un segnale invisibile inserito da alcuni produttori di AI", "<strong>Modelli di rilevamento</strong>: cercano le tracce di generatori, volti sostituiti e voci clonate"],
@@ -92,7 +92,7 @@ window.SLIDE = (function () {
       "Prova", ["Chiedi: che cos’è l’intelligenza estesa?", "Fatti spiegare Singularity e transumanesimo come a un bambino"],
       "Quali forme di intelligenza giornalistica può estendere l’AI?"),
 
-    `<div class="slide">${testa("Da portare in redazione", CA)}<table>
+    `<div class="slide">${testa("", "La cassetta degli attrezzi AI del giornalista")}<table>
 <tr><td>Trascrivere</td><td>Otter.ai · Trint, Plaud, Sonix, Happy Scribe, noScribe</td></tr>
 <tr><td>Intercettare</td><td>NewsWhip Spike, Dataminr · Factal, GDELT</td></tr>
 <tr><td>Scrivere</td><td>ChatGPT · Claude, Gemini, QuillBot</td></tr>
@@ -105,15 +105,15 @@ window.SLIDE = (function () {
 
     due(CA, "Eventi in tempo reale",
       "NewsWhip Spike e Dataminr", ["Segnalano le notizie quando nascono", "Filtrano per tema e area geografica", "Stimano quali storie cresceranno"],
-      "Attenzione", ["Un avviso non è una conferma", "Virale non significa rilevante", "Chiama le fonti prima di pubblicare"]),
+      "Attenzione", ["L’avviso va verificato con le fonti", "La diffusione non indica la rilevanza", "Contattare le fonti prima di pubblicare"]),
 
     due(CA, "Scrittura e revisione",
       "ChatGPT", ["Struttura gli appunti, propone titoli e sommari", "Segnala ripetizioni e frasi troppo lunghe", "Adatta il testo a social e newsletter"],
-      "Attenzione", ["Nomi, cifre e citazioni non sono garantiti", "Controlla ogni informazione assente dalla fonte", "Titolo e voce restano tuoi"]),
+      "Attenzione", ["Nomi, cifre e citazioni non sono garantiti", "Controlla ogni informazione assente dalla fonte", "Titolo e stile restano del giornalista"]),
 
     due(CA, "Analisi dei documenti",
       "Google Pinpoint", ["Rende ricercabili PDF, scansioni, email, audio", "Estrae persone, organizzazioni, luoghi", "Gratuito, su richiesta di accesso; supporta l’italiano"],
-      "Attenzione", ["Una ricorrenza non è ancora una notizia", "Leggi i documenti su cui firmi", "Proteggi la fonte: valuta cosa caricare online"]),
+      "Attenzione", ["Una ricorrenza va verificata", "Leggere i documenti su cui si firma", "Proteggi la fonte: valuta cosa caricare online"]),
 
     grande("", "Debrief e conclusioni", "", `<div class="box">Con tutti i relatori · modera Francesca Pierri</div>`)
   ];
