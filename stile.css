@@ -114,6 +114,7 @@ footer{margin-top:30px}
 .slide .box{background:var(--riquadro);padding:22px 28px}
 .slide .box h3{font-size:28px;color:var(--ciano);margin-bottom:12px}
 .slide .box li{font-size:24px}
+.slide a{color:var(--ciano);text-decoration:underline;text-underline-offset:4px}
 .slide .nota{margin-top:auto;background:var(--tasto);padding:14px 24px;font-weight:600}
 .slide.grande{justify-content:center;align-items:center;text-align:center;
   background:var(--rete) center/cover,linear-gradient(180deg,#0e508d,#05a3da 75%,#0b6fb0)}
