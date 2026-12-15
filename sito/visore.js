@@ -18,7 +18,7 @@
   }
   function scegli(i) {
     mazzo = mazzi[i];
-    const url = "slide/" + encodeURIComponent(mazzo.file) + (mazzo.interne ? "?v=202612151452" : "");
+    const url = "slide/" + encodeURIComponent(mazzo.file) + (mazzo.interne ? "?v=202612151512" : "");
     const pdf = /\.pdf$/i.test(mazzo.file);
     $("scarica").href = url;
     $("scarica").textContent = pdf ? "Scarica il PDF" : "Scarica il file";

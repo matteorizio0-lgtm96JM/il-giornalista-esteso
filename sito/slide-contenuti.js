@@ -26,13 +26,15 @@ window.SLIDE = (function () {
 <tr><td>17:45 – 18:00</td><td>Debrief e conclusioni</td></tr></table></div>`,
 
 
+    grande("", "Dove passa il confine tra usare lo strumento e delegare il giudizio?", "Cosa sta già cambiando nelle redazioni, al di là dell’hype? Quali errori si ripetono più spesso?"),
+
     grande("Blocco 1", "Strumenti e regole", "", `<div class="box">Con Gualtiero e Roberto Carraro</div>`),
 
     `<div class="slide">${testa(B1, "AI literacy, responsabilità e trasparenza")}<div class="colonne tre"><div class="box"><h3>AI literacy</h3><p>L’AI Act chiede formazione e uso consapevole, agli editori e al singolo giornalista</p></div><div class="box"><h3>Responsabilità</h3><p>Il giornalista risponde di ciò che pubblica</p></div><div class="box"><h3>Trasparenza</h3><p>Quando e quanto dichiarare l’uso dell’AI</p></div></div><div class="nota">Ci sono applicazioni di IA che i giornalisti usano senza rendersene conto, ad esempio i motori di ricerca?</div></div>`,
 
     due(B1, "DecisiOnAI: decidere prima di adottare",
       "A cosa serve", ["Analizza le applicazioni di AI usate nel lavoro", "Identifica i rischi e le mitigazioni secondo AI Act e leggi italiane", "Aiuta a decidere non solo se adottare uno strumento, ma anche come"],
-      "Il caso: le interviste impossibili", ["Sarah Varetto intervista JFK (Sky TG24, 2023, prima dell’AI Act)", "Roberto Inciocchi intervista Alan Turing (Patù, Rai 2, 2026)"],
+      "Il caso: le interviste impossibili", ["<a href=\"https://tg24.sky.it/tecnologia/2023/07/15/intervista-john-fitzgerald-kennedy-ia\" target=\"_blank\" rel=\"noopener\">Sarah Varetto intervista JFK (Sky TG24, 2023, prima dell’AI Act)</a>", "<a href=\"https://www.raiplay.it/video/2026/10/Unintervista-impossibile-Roberto-Inciocchi-e-Alan-Turing---Patu---La-passione-delle-idee--07102026-0432c911-fe17-4752-bb7b-53dca58d03f6.html\" target=\"_blank\" rel=\"noopener\">Roberto Inciocchi intervista Alan Turing (Patù, Rai 2, 2026)</a>"],
       "Strumento sviluppato da Carraro LAB"),
 
     punti(B1, "Esercitazione: DecisiOnAI", [
@@ -52,7 +54,7 @@ window.SLIDE = (function () {
 
     due(B2, "Verifica di immagini e video",
       "Due approcci", ["<strong>Filigrane digitali</strong>: un segnale invisibile inserito da alcuni produttori di AI", "<strong>Modelli di rilevamento</strong>: cercano le tracce di generatori, volti sostituiti e voci clonate"],
-      "SynthID Detector", ["Strumento gratuito di Google", "Cerca la filigrana SynthID in immagini, video e audio", "Alternative: InVID-WeVerify, Hive AI Detector, Sensity AI", "<a href=\"https://www.youtube.com/watch?v=9btDaOcfIMY\" target=\"_blank\" rel=\"noopener\">Video di presentazione</a>"],
+      "SynthID Detector", ["Strumento gratuito di Google", "Cerca la filigrana SynthID in immagini, video e audio", "Alternative: InVID-WeVerify, Hive AI Detector, Sensity AI"],
       "Il risultato è un indizio, non un verdetto."),
 
     due(B2, "Il falso alle elezioni comunali",
@@ -62,7 +64,7 @@ window.SLIDE = (function () {
 
     due(B2, "Fact checking",
       "Cosa fa l’AI", ["Monitora notizie, social e trasmissioni", "Isola le affermazioni verificabili", "Riconosce le falsità già smentite quando tornano con parole diverse"],
-      "Full Fact AI", ["Sviluppata dall’organizzazione britannica Full Fact", "Trascrive audio e video in tempo reale", "Lavora in inglese, francese e arabo", "Alternative: Google Fact Check Explorer, Genspark, Manus", "<a href=\"https://www.youtube.com/watch?v=RqG4CE2oqis\" target=\"_blank\" rel=\"noopener\">Video di presentazione</a>"],
+      "Full Fact AI", ["Sviluppata dall’organizzazione britannica Full Fact", "Trascrive audio e video in tempo reale", "Lavora in inglese, francese e arabo", "Alternative: Google Fact Check Explorer, Genspark, Manus"],
       "Il caso: una cifra sull’accoglienza, già smentita, ricompare in un’intervista televisiva."),
 
     punti(B2, "Esercitazione: Fact Check Explorer", [
@@ -72,7 +74,7 @@ window.SLIDE = (function () {
     ], "Un verdetto prodotto dall’AI, anche se corretto, può essere pubblicato come verifica giornalistica?"),
 
     due(B2, "Ricerca di fonti",
-      "Perplexity", ["Motore di ricerca conversazionale con citazioni numerate", "Si può restringere a fonti accademiche o notizie", "Alternative: Symbolic AI, Elicit, Scite, Semantic Scholar", "<a href=\"https://www.youtube.com/watch?v=9_dneN6EUvo&t=50s\" target=\"_blank\" rel=\"noopener\">Video di presentazione</a>"],
+      "Perplexity", ["Motore di ricerca conversazionale con citazioni numerate", "Si può restringere a fonti accademiche o notizie", "Alternative: Symbolic AI, Elicit, Scite, Semantic Scholar"],
       "Il caso West Nile", ["Una cronista ricostruisce in poche ore un tema mai seguito", "Aprendo i bollettini scopre un dato riferito all’anno sbagliato", "Lo corregge e intervista un epidemiologo"],
       "Verifica sempre sulla fonte originale: dato, anno, provenienza."),
 
@@ -96,19 +98,19 @@ window.SLIDE = (function () {
 </div>`,
 
     due(CA, "Trascrizione di interviste",
-      "Otter.ai", ["Trascrive dal vivo o da file audio e video", "Separa gli interlocutori", "Cerca nomi e temi, collega ogni frase all’audio", "<a href=\"https://www.youtube.com/watch?v=eAXR5X8nnJw\" target=\"_blank\" rel=\"noopener\">Video di presentazione</a>"],
+      "Otter.ai", ["Trascrive dal vivo o da file audio e video", "Separa gli interlocutori", "Cerca nomi e temi, collega ogni frase all’audio"],
       "Attenzione", ["Riascolta ogni frase prima di metterla tra virgolette", "Controlla nomi, cifre e termini tecnici", "Per fonti sensibili: noScribe lavora senza connessione"]),
 
     due(CA, "Eventi in tempo reale",
-      "NewsWhip Spike e Dataminr", ["Segnalano le notizie quando nascono", "Filtrano per tema e area geografica", "Stimano quali storie cresceranno", "<a href=\"https://www.youtube.com/watch?v=w1ENEKKYDZ8\" target=\"_blank\" rel=\"noopener\">Video NewsWhip</a>", "<a href=\"https://www.youtube.com/watch?v=SfcqKSQT8Fs\" target=\"_blank\" rel=\"noopener\">Video Dataminr</a>"],
+      "NewsWhip Spike e Dataminr", ["Segnalano le notizie quando nascono", "Filtrano per tema e area geografica", "Stimano quali storie cresceranno"],
       "Attenzione", ["L’avviso va verificato con le fonti", "La diffusione non indica la rilevanza", "Contattare le fonti prima di pubblicare"]),
 
     due(CA, "Scrittura e revisione",
-      "ChatGPT", ["Struttura gli appunti, propone titoli e sommari", "Segnala ripetizioni e frasi troppo lunghe", "Adatta il testo a social e newsletter", "<a href=\"https://www.youtube.com/watch?v=kjKMZZiO-lM\" target=\"_blank\" rel=\"noopener\">Video di presentazione</a>"],
+      "ChatGPT", ["Struttura gli appunti, propone titoli e sommari", "Segnala ripetizioni e frasi troppo lunghe", "Adatta il testo a social e newsletter"],
       "Attenzione", ["Nomi, cifre e citazioni non sono garantiti", "Controlla ogni informazione assente dalla fonte", "Titolo e stile restano del giornalista"]),
 
     due(CA, "Analisi dei documenti",
-      "Google Pinpoint", ["Rende ricercabili PDF, scansioni, email, audio", "Estrae persone, organizzazioni, luoghi", "Gratuito, su richiesta di accesso; supporta l’italiano", "<a href=\"https://www.youtube.com/watch?v=Hn9xgSMxawg\" target=\"_blank\" rel=\"noopener\">Video di presentazione</a>"],
+      "Google Pinpoint", ["Rende ricercabili PDF, scansioni, email, audio", "Estrae persone, organizzazioni, luoghi", "Gratuito, su richiesta di accesso; supporta l’italiano"],
       "Attenzione", ["Una ricorrenza va verificata", "Leggere i documenti su cui si firma", "Proteggi la fonte: valuta cosa caricare online"]),
 
     grande("", "Debrief e conclusioni", "", `<div class="box">Con tutti i relatori · modera Francesca Pierri</div>`)
