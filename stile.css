@@ -106,7 +106,7 @@ footer{margin-top:30px}
   display:flex;flex-direction:column;text-align:left;
   background:var(--rete) center/cover,linear-gradient(160deg,#0e508d,#0a3a66 55%,#0a2c4a)}
 .slide .occhiello{font:600 21px var(--data);color:var(--ciano);text-transform:uppercase;letter-spacing:.06em}
-.slide h2{font-size:50px;margin:6px 0 30px}
+.slide h2{font-size:50px;padding-bottom:16px;margin:6px 0 26px;border-bottom:3px solid #fff}
 .slide ul{list-style:none}
 .slide li{position:relative;padding-left:34px;margin-bottom:14px}
 .slide li::before{content:"»";position:absolute;left:0;color:var(--ciano);font-weight:700}
