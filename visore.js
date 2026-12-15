@@ -1,4 +1,4 @@
-// Visualizzatore: la presentazione del corso più i file aggiunti nella cartella slide/.
+﻿// Visualizzatore: la presentazione del corso più i file aggiunti nella cartella slide/.
 (function () {
   const $ = id => document.getElementById(id);
   const palco = $("palco");
@@ -18,7 +18,7 @@
   }
   function scegli(i) {
     mazzo = mazzi[i];
-    const url = "slide/" + encodeURIComponent(mazzo.file) + (mazzo.interne ? "?v=202612151512" : "");
+    const url = "slide/" + encodeURIComponent(mazzo.file) + (mazzo.interne ? "?v=202612151524" : "");
     const pdf = /\.pdf$/i.test(mazzo.file);
     $("scarica").href = url;
     $("scarica").textContent = pdf ? "Scarica il PDF" : "Scarica il file";
