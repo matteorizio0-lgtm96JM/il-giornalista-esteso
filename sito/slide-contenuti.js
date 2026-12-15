@@ -5,14 +5,14 @@ window.SLIDE = (function () {
   const h = t => `<h3>${t}</h3>`;
   const link = (u, t) => `<a href="${u}" target="_blank" rel="noopener">${t}</a>`;
   const pag = (titolo, corpo) => `<div class="slide${corpo.replace(/<[^>]*>/g, "").length > 640 ? " fitta" : ""}"><header><h2>${titolo}</h2></header><div class="corpo">${corpo}</div></div>`;
-  const sezione = (titolo, sotto) => `<div class="slide copertina"><h2>${titolo}</h2>${sotto ? p(sotto) : ""}</div>`;
+  const sezione = titolo => `<div class="slide copertina"><h2>${titolo}</h2></div>`;
 
   return [
     `<div class="slide copertina"><img src="img/logo-carrarolab.png" alt="CarraroLAB innovation design"><h2>IL GIORNALISTA ESTESO<br>AI Tools per il giornalismo</h2><p>Usare l’intelligenza artificiale senza perdere il controllo della notizia</p><p>Mercoledì 16 dicembre 2026, 14:00 – 18:00<br>Esperienza Europa – David Sassoli, Piazza Venezia 6, Roma</p></div>`,
 
     pag("Indice", `<div class="due"><div>${h("Blocco 1. Strumenti e regole")}${ul(["Compliance e supporto alle decisioni nell’adozione dell’AI", "AI City"])}${h("Blocco 2. Verifica, fonti e responsabilità")}${ul(["Verifica di immagini e video", "Fact checking", "Ricerca di fonti"])}</div><div>${h("Blocco 3. Media e futuro dell’informazione")}${ul(["Dibattito, pluralismo e decisione democratica", "AI Book"])}${h("La cassetta degli attrezzi AI del giornalista")}${ul(["Trascrizione di interviste", "Rilevamento di eventi in tempo reale", "Scrittura e revisione dei testi", "Analisi dei documenti"])}</div></div>`),
 
-    sezione("Blocco 1", "Strumenti e regole"),
+    sezione("Strumenti e regole"),
 
     pag("Compliance e supporto alle decisioni nell’adozione dell’AI",
       p("In base alle norme dell’AI Act e alle leggi italiane, enti pubblici, aziende private, professionisti e media sono tenuti ad analizzare le specifiche applicazioni di Intelligenza Artificiale utilizzate nel contesto professionale, a identificare i rischi correlati e a trovare le soluzioni per mitigarli.") +
@@ -60,7 +60,7 @@ window.SLIDE = (function () {
       "Utilizzare il chatbot per navigare (brevetto Carraro Lab)"]) +
       h("Domande di discussione") + ul(["Come favorire la divulgazione delle tematiche dell’AI presso il grande pubblico?", "Qual è il ruolo del giornalista nella sfida dell’AI Literacy?"])),
 
-    sezione("Blocco 2", "Verifica, fonti e responsabilità"),
+    sezione("Verifica, fonti e responsabilità"),
 
     pag("Verifica di immagini e video",
       p("L’intelligenza artificiale applicata alla verifica dei contenuti visivi aiuta a capire se un’immagine, un video o un audio sono stati generati o modificati artificialmente. Esistono due approcci complementari:") +
@@ -138,7 +138,7 @@ window.SLIDE = (function () {
       "Quando l’AI sintetizza il lavoro di altre testate senza che il lettore visiti i loro siti, chi paga il giornalismo da cui quelle risposte attingono?",
       "Uno studio molto citato è per questo affidabile, e come può un giornalista non specialista valutarne la solidità?"])),
 
-    sezione("Blocco 3", "Media e futuro dell’informazione"),
+    sezione("Media e futuro dell’informazione"),
 
     pag("Dibattito, pluralismo e decisione democratica",
       p("Nel dibattito democratico, riportato anche nei media, nei talk show e in altri generi giornalistici, va preservato il diritto fondamentale della espressione pluralistica delle opinioni.") +
