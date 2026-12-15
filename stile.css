@@ -102,20 +102,20 @@ footer{margin-top:30px}
 .alt{font-size:16px;color:var(--ciano);margin-top:10px}
 
 /* slide 1280x720 */
-.slide{width:1280px;height:720px;overflow:hidden;background:#fff;color:#0a2c4a;font:300 28px/1.42 "Outfit","Segoe UI",sans-serif;text-align:left;display:flex;flex-direction:column}
-.slide header{height:120px;flex:none;display:flex;align-items:center;padding:0 72px;color:#fff;background:#0b3f6f}
-.slide header h2{font-size:38px;line-height:1.15;font-weight:600;margin:0;padding:0;border:0;color:#fff}
-.slide .corpo{padding:30px 72px 16px}
+.slide{width:1280px;height:720px;overflow:hidden;color:#fff;font:300 28px/1.42 "Outfit","Segoe UI",sans-serif;text-align:left;display:flex;flex-direction:column;background:#06243e url("img/sfondo-scuro.jpg") center/cover}
+.slide header{flex:none;padding:50px 72px 0}
+.slide header h2{font-size:44px;line-height:1.15;font-weight:600;margin:0;padding:0;border:0;color:#fff}
+.slide .corpo{padding:28px 72px 16px}
 .slide.fitta{font-size:25px}
 .slide .corpo p{margin:0 0 16px}
-.slide .corpo h3{font-size:1.04em;font-weight:600;color:#0e508d;margin:6px 0 10px}
-.slide .corpo ul{list-style:disc;padding-left:28px;margin:0 0 16px}
-.slide .corpo li{margin-bottom:8px}
-.slide .corpo li::marker{color:#127ab0}
-.slide .corpo a{color:#0f6da0}
+.slide .corpo h3{font-size:1.04em;font-weight:600;color:var(--ciano);margin:8px 0 10px}
+.slide .corpo ul{list-style:none;margin:0 0 16px;padding:0}
+.slide .corpo li{position:relative;padding-left:34px;margin-bottom:10px}
+.slide .corpo li::before{content:"»";position:absolute;left:0;color:var(--ciano);font-weight:700}
+.slide .corpo a{color:var(--ciano)}
 .slide .corpo strong{font-weight:600}
 .slide .due{display:grid;grid-template-columns:1fr 1fr;gap:56px}
-.slide.copertina{justify-content:center;padding:0 96px;color:#fff;background:#06243e url("img/sfondo-scuro.jpg") center/cover}
+.slide.copertina{justify-content:center;padding:0 96px}
 .slide.copertina img{height:74px;align-self:flex-start;margin-bottom:44px}
 .slide.copertina h2{font-size:64px;line-height:1.15;font-weight:700;margin:0 0 22px;padding:0;border:0;color:#fff}
 .slide.copertina p{font-size:30px;margin:0 0 18px}
