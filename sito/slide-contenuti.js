@@ -9,10 +9,10 @@ window.SLIDE = (function () {
   const due = (occhiello, titolo, t1, a1, t2, a2, nota) =>
     `<div class="slide">${testa(occhiello, titolo)}<div class="colonne"><div class="box"><h3>${t1}</h3>${lista(a1)}</div><div class="box"><h3>${t2}</h3>${lista(a2)}</div></div>${nota ? `<div class="nota">${nota}</div>` : ""}</div>`;
 
-  const B1 = "Blocco 1 · Strumenti e regole";
-  const B2 = "Blocco 2 · Verifica, fonti e responsabilità";
-  const B3 = "Blocco 3 · Media e futuro dell’informazione";
-  const CA = "";
+  const B1 = "Strumenti e regole";
+  const B2 = "Verifica, fonti e responsabilità";
+  const B3 = "Media e futuro dell’informazione";
+  const CA = "La cassetta degli attrezzi AI del giornalista";
 
   return [
     `<div class="slide grande"><img src="img/logo-carrarolab.png" alt="CarraroLAB innovation design"><h2>IL GIORNALISTA ESTESO</h2><p><strong>Usare l’intelligenza artificiale senza perdere il controllo della notizia</strong></p><div class="box">Mercoledì 16 dicembre 2026, 14:00 – 18:00<br>Esperienza Europa – David Sassoli · Piazza Venezia 6, Roma</div></div>`,
@@ -92,7 +92,7 @@ window.SLIDE = (function () {
       "Prova", ["Chiedi: che cos’è l’intelligenza estesa?", "Fatti spiegare Singularity e transumanesimo come a un bambino"],
       "Quali forme di intelligenza giornalistica può estendere l’AI?"),
 
-    `<div class="slide">${testa("", "La cassetta degli attrezzi AI del giornalista")}<table>
+    `<div class="slide">${testa("Da portare in redazione", CA)}<table>
 <tr><td>Trascrivere</td><td>Otter.ai · Trint, Plaud, Sonix, Happy Scribe, noScribe</td></tr>
 <tr><td>Intercettare</td><td>NewsWhip Spike, Dataminr · Factal, GDELT</td></tr>
 <tr><td>Scrivere</td><td>ChatGPT · Claude, Gemini, QuillBot</td></tr>
