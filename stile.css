@@ -114,7 +114,7 @@ footer{margin-top:30px}
 .slide .box{background:var(--riquadro);padding:22px 28px}
 .slide .box h3{font-size:28px;color:var(--ciano);margin-bottom:12px}
 .slide .box li{font-size:24px}
-.slide .nota{margin-top:auto;background:none;padding:0;font-size:24px;font-weight:300}
+.slide .nota{margin-top:auto;background:var(--tasto);padding:14px 24px;font-weight:600}
 .slide.grande{justify-content:center;align-items:center;text-align:center;
   background:var(--rete) center/cover,linear-gradient(180deg,#0e508d,#05a3da 75%,#0b6fb0)}
 .slide.grande h2{border:0;font-size:72px;margin:14px 0;padding:0;max-width:1080px;line-height:1.12}
