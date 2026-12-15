@@ -28,11 +28,7 @@ window.SLIDE = (function () {
 
     grande("Blocco 1", "Strumenti e regole", "", `<div class="box">Con Gualtiero e Roberto Carraro</div>`),
 
-    punti(B1, "AI literacy, responsabilità e trasparenza", [
-      "<strong>AI literacy</strong>: l’AI Act chiede formazione e uso consapevole, agli editori e al singolo giornalista",
-      "<strong>Responsabilità</strong>: il giornalista risponde di ciò che pubblica",
-      "<strong>Trasparenza</strong>: quando e quanto dichiarare l’uso dell’AI"
-    ], "Ci sono applicazioni di IA che i giornalisti usano senza rendersene conto, ad esempio i motori di ricerca?"),
+    `<div class="slide">${testa(B1, "AI literacy, responsabilità e trasparenza")}<div class="colonne tre"><div class="box"><h3>AI literacy</h3><p>L’AI Act chiede formazione e uso consapevole, agli editori e al singolo giornalista</p></div><div class="box"><h3>Responsabilità</h3><p>Il giornalista risponde di ciò che pubblica</p></div><div class="box"><h3>Trasparenza</h3><p>Quando e quanto dichiarare l’uso dell’AI</p></div></div><div class="nota">Ci sono applicazioni di IA che i giornalisti usano senza rendersene conto, ad esempio i motori di ricerca?</div></div>`,
 
     due(B1, "DecisiOnAI: decidere prima di adottare",
       "A cosa serve", ["Analizza le applicazioni di AI usate nel lavoro", "Identifica i rischi e le mitigazioni secondo AI Act e leggi italiane", "Aiuta a decidere non solo se adottare uno strumento, ma anche come"],
