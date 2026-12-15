@@ -271,3 +271,6 @@ body.sito::before{content:"";position:fixed;inset:0;z-index:-1;background:url("i
 .cl-pannello .elenco-strumenti p{position:relative;padding:0 0 0 26px;margin:0 0 20px;border:0}
 .cl-pannello .elenco-strumenti p::before{content:"";position:absolute;left:3px;top:.7em;width:8px;height:8px;border-radius:50%;background:var(--ciano)}
 .cl-pannello .riquadro p.cl-chiusura{font-size:clamp(16px,1.4vw,20px);font-weight:500;margin-top:34px;max-width:60em}
+.slide .colonne.tre{grid-template-columns:repeat(3,1fr);gap:28px}
+.slide .colonne.tre .box{padding:26px 26px 30px}
+.slide .colonne.tre .box p{font-size:25px;line-height:1.4}
