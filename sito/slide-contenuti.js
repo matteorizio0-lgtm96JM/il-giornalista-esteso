@@ -32,7 +32,7 @@ window.SLIDE = (function () {
       "<strong>AI literacy</strong>: l’AI Act chiede formazione e uso consapevole, agli editori e al singolo giornalista",
       "<strong>Responsabilità</strong>: il giornalista risponde di ciò che pubblica",
       "<strong>Trasparenza</strong>: quando e quanto dichiarare l’uso dell’AI"
-    ], "In discussione: ci sono applicazioni di IA che i giornalisti usano senza rendersene conto, ad esempio i motori di ricerca?"),
+    ], "Ci sono applicazioni di IA che i giornalisti usano senza rendersene conto, ad esempio i motori di ricerca?"),
 
     due(B1, "DecisiOnAI: decidere prima di adottare",
       "A cosa serve", ["Analizza le applicazioni di AI usate nel lavoro", "Identifica i rischi e le mitigazioni secondo AI Act e leggi italiane", "Aiuta a decidere non solo se adottare uno strumento, ma anche come"],
@@ -45,12 +45,12 @@ window.SLIDE = (function () {
       "Descrivi in DecisiOnAI l’applicazione e il caso d’uso",
       "Avvia l’analisi e leggi rischi, mitigazioni e vantaggi",
       "Decidi se adottarla, e con quali avvertenze"
-    ], "In discussione: ci sono strumenti di AI che usiamo senza accorgercene? Le norme sono adeguate?"),
+    ], "Ci sono strumenti di AI che usiamo senza accorgercene? Le norme sono adeguate?"),
 
     due(B1, "AI City: l’intelligenza artificiale in una città",
       "A cosa serve", ["Una città in realtà virtuale mostra l’AI nella società: casa, scuola, piazza, ufficio, fabbrica, ospedale", "Sostiene l’AI literacy (art. 4 AI Act)", "Il giornalista diventa divulgatore critico dell’AI"],
       "Esercitazione", ["Visita AI City dallo smartphone", "Prova il chatbot di navigazione", "Immagina un evento di divulgazione, online o in presenza"],
-      "In discussione: qual è il ruolo del giornalista nella sfida dell’AI literacy?"),
+      "Qual è il ruolo del giornalista nella sfida dell’AI literacy?"),
 
     grande("Blocco 2", "Verifica, fonti e responsabilità", "", `<div class="box">Il caso New York Times contro OpenAI</div>`),
 
@@ -62,7 +62,7 @@ window.SLIDE = (function () {
     due(B2, "Il falso alle elezioni comunali",
       "Il caso", ["In redazione arrivano la foto di un candidato sindaco e il vocale di un assessore", "Nella foto c’è la filigrana di un generatore, nell’audio nulla", "L’assenza di filigrana non prova l’autenticità: servono smentite e riscontri"],
       "Esercitazione", ["Analizza le immagini di prova con SynthID Detector o Hive", "Quali sono generate, quali vere, quali ritoccate?"],
-      "In discussione: una foto vera ritoccata con l’AI è ancora un documento affidabile?"),
+      "Una foto vera ritoccata con l’AI è ancora un documento affidabile?"),
 
     due(B2, "Fact checking",
       "Cosa fa l’AI", ["Monitora notizie, social e trasmissioni", "Isola le affermazioni verificabili", "Riconosce le falsità già smentite quando tornano con parole diverse"],
@@ -73,7 +73,7 @@ window.SLIDE = (function () {
       "Cerca su Google Fact Check Explorer le tre affermazioni mostrate in sala",
       "Annota chi le ha verificate e con quale esito",
       "Apri le fonti: esistono, sono pertinenti, confermano il verdetto?"
-    ], "In discussione: un verdetto prodotto dall’AI, anche se corretto, può essere pubblicato come verifica giornalistica?"),
+    ], "Un verdetto prodotto dall’AI, anche se corretto, può essere pubblicato come verifica giornalistica?"),
 
     due(B2, "Ricerca di fonti",
       "Perplexity", ["Motore di ricerca conversazionale con citazioni numerate", "Si può restringere a fonti accademiche o notizie", "Alternative: Symbolic AI, Elicit, Scite, Semantic Scholar"],
@@ -85,7 +85,7 @@ window.SLIDE = (function () {
     due(B3, "Council: il dibattito a più voci",
       "A cosa serve", ["L’AI tende a dare ragione all’utente (<em>AI sycophancy</em>)", "Council simula il contrario: un confronto tra posizioni diverse", "Si passa ai voti, con le motivazioni"],
       "Il caso", ["Un consiglio comunale discute le “Human Media”, alternative ai social per gli under 13", "Budget proposto: 10.000 euro"],
-      "In discussione: l’AI polarizzerà le posizioni o aiuterà il pluralismo?"),
+      "L’AI polarizzerà le posizioni o aiuterà il pluralismo?"),
 
     due(B3, "AI-book: il libro che si estende",
       "Homo Extensus", ["Un libro con cui si può conversare, con indici adattivi", "L’autore non è sostituito ma esteso", "La lettura è personalizzata e coerente con le sue idee"],
